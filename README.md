@@ -15,12 +15,17 @@ the release metadata, APK size, SHA-256, package name, version code, minimum
 Android version, debug flag, and signing certificate before opening the system
 installer.
 
+Downloads run inside the app with an HTTPS streaming client. Incomplete files
+are kept as `.part` files and resumed with a validated HTTP Range request.
+Progress, cancellation, and retry are handled directly instead of delegating to
+the device's system download service.
+
 ## Retry policy
 
 The updater does not persist a failure cooldown, retry limit, disabled flag, or
 download circuit breaker. A network, storage, checksum, or signature failure can
-always be retried manually. Only duplicate concurrent work is collapsed to avoid
-starting the same task twice.
+always be retried manually, and an incomplete `.part` file can be resumed. Only
+duplicate concurrent work is collapsed to avoid starting the same task twice.
 
 ## Signing and upgrade compatibility
 

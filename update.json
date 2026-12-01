@@ -1,11 +1,11 @@
 {
   "packageName": "com.nasoft.socmark",
-  "versionCode": 233,
-  "versionName": "6.0.1",
+  "versionCode": 235,
+  "versionName": "6.0.3",
   "minSdk": 15,
-  "assetName": "socmark-6.0.1-insights-signed.apk",
+  "assetName": "socmark-6.0.3-insights-signed.apk",
   "size": 14337941,
-  "sha256": "6a49ca2287536c5067f39f89b220b7956fef6beafa2b570b02be3b1eb05a2975",
+  "sha256": "09ac0ec59c6b7cceb06e6bbafcf9534c1f3fdf217fa7d497947c91b6bbe9ff89",
   "releasedAt": "2026-12-01",
-  "notes": "软件内更新已接入固定 GitHub Releases。支持后台下载、断点由系统下载服务管理、APK 长度与 SHA-256 校验、包名/版本/最低系统版本检查和安装证书一致性检查；失败后没有次数限制，可随时手动重试。"
+  "notes": "软件内更新改为应用内 HTTPS 流式下载，修复部分设备或代理环境下系统下载器停在 0% 的问题。支持真实进度、.part 断点续传、取消下载和无限手动重试；不保存失败冷却、禁用状态或下载熔断。安装前继续校验 APK 长度、SHA-256、包名、版本、最低系统版本和安装证书。"
 }

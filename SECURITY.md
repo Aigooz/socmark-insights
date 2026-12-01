@@ -10,6 +10,12 @@ The APK URL is derived from a strictly validated asset name in that manifest.
 The updater does not accept arbitrary URLs, a custom DNS resolver, a custom
 `TrustManager`, or a hostname-verifier override.
 
+The application downloads the APK itself over HTTPS and follows at most five
+redirects, all of which must remain on `github.com` or
+`*.githubusercontent.com`. Incomplete data stays in a `.part` file and is
+resumed only when the server returns a matching HTTP `Content-Range`. Network
+or validation failures do not create a persisted cooldown or disabled state.
+
 Before invoking the Android installer, the client checks:
 
 1. the update manifest's package name, version, minimum SDK, size, and SHA-256;

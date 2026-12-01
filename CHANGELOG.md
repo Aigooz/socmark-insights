@@ -1,9 +1,27 @@
 # Changelog
 
+## 6.0.3 (235)
+
+- Replaced the system download service with an in-app HTTPS streaming
+  downloader.
+- Added accurate byte progress, cancellation, `.part` resumption, and HTTP
+  Range validation.
+- Kept unlimited manual retry with no persisted failure cooldown, disabled
+  flag, retry cap, or download circuit breaker.
+- Preserved strict HTTPS host checks and APK size, SHA-256, package, version,
+  minimum SDK, debug-flag, and signing-certificate verification.
+
+## 6.0.2 (234)
+
+- Moved the update transfer into the app to avoid system downloader scheduling
+  and proxy incompatibilities.
+- Preserved the fixed GitHub Releases manifest and the complete APK validation
+  chain introduced in 6.0.1.
+
 ## 6.0.1 (233)
 
 - Added in-app GitHub Releases update checks.
-- Added resumable system downloads outside the app process.
+- Added resumable update downloads.
 - Added strict update-manifest parsing and fixed-source validation.
 - Added APK size, SHA-256, package, version, SDK, debug, and certificate checks.
 - Added Android unknown-source permission handling and system-installer launch.
