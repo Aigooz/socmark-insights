@@ -1,0 +1,8 @@
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.pass
+secret*
+token*
