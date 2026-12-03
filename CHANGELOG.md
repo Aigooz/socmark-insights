@@ -1,5 +1,25 @@
 # Changelog
 
+## 6.2.0 (250)
+
+- Removed the legacy application, launcher, more than forty old activities,
+  `FixService`, JD/Kepler and advertising entry points, broad package queries,
+  unused Wi-Fi/status-bar permissions, and every bundled native library.
+- Reduced the runtime manifest to exactly three activities: simplified home,
+  data insights, and the in-app updater.
+- Made the verified snapshot paint immediately instead of attempting to open
+  the legacy encrypted database before showing usable data.
+- Kept first-party and authoritative third-party page checks as separately
+  labeled supplements rather than treating them as the unavailable live API.
+- Added clearer timeout, DNS, and connection-failure messages to update checks.
+- Added build and regression guards that reject legacy runtime declarations
+  and native libraries.
+- Retained unlimited in-task reconnect, validated Range continuation, and the
+  complete APK size, SHA-256, package, version, SDK, debug, and certificate
+  verification chain without a download circuit breaker.
+- Reduced the signed APK from 14,342,037 bytes to 9,024,345 bytes and kept the
+  same test-channel signing certificate for in-place upgrades from 6.0.2 onward.
+
 ## 6.1.2 (244)
 
 - Removed the remaining legacy-style double navigation from the home and

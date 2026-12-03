@@ -7,7 +7,7 @@ fixed update feed used by the app.
 
 Direct APK:
 
-<https://github.com/Aigooz/socmark-insights/releases/download/v6.1.2/socmark-6.1.2-insights-signed.apk>
+<https://github.com/Aigooz/socmark-insights/releases/download/v6.2.0/socmark-6.2.0-insights-signed.apk>
 
 ## Latest release
 
@@ -25,6 +25,19 @@ Downloads run inside the app with an HTTPS streaming client. Incomplete files
 are kept as `.part` files and resumed with a validated HTTP Range request.
 Progress, cancellation, and retry are handled directly instead of delegating to
 the device's system download service.
+
+## Simplified runtime
+
+The `6.2.0` rebuild removes the legacy launcher, application subclass,
+`FixService`, third-party commerce/advertising entry points, broad package
+queries, unused network/status-bar permissions, and all bundled native
+libraries. The manifest exposes only three activities: the simplified home,
+data insights, and the in-app updater.
+
+The insight screen no longer waits on the old encrypted database. Its verified
+snapshot paints immediately, and successful authority checks can only add
+separately labeled records. This reduces dependence on the unavailable
+upstream service while preserving the original data's source boundaries.
 
 ## Data status
 
