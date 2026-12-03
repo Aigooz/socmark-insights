@@ -7,7 +7,7 @@ fixed update feed used by the app.
 
 Direct APK:
 
-<https://github.com/Aigooz/socmark-insights/releases/download/v6.2.0/socmark-6.2.0-insights-signed.apk>
+<https://github.com/Aigooz/socmark-insights/releases/download/v6.3.0/socmark-6.3.0-insights-signed.apk>
 
 ## Latest release
 
@@ -25,6 +25,13 @@ Downloads run inside the app with an HTTPS streaming client. Incomplete files
 are kept as `.part` files and resumed with a validated HTTP Range request.
 Progress, cancellation, and retry are handled directly instead of delegating to
 the device's system download service.
+
+Starting with `6.3.0`, the app also checks for updates when the simplified home
+screen starts or returns to the foreground. A newer release produces both an
+in-app banner and a system notification. Android 5.0 and later schedules a
+persisted six-hour `JobScheduler` check subject to normal system background
+policy. Android 13 and later asks for notification permission. Tapping the
+notification opens the in-app updater.
 
 ## Simplified runtime
 
@@ -58,7 +65,8 @@ The updater does not persist a failure cooldown, retry limit, disabled flag, or
 download circuit breaker. Transient transfer failures automatically reconnect
 from the validated `.part` offset without a retry cap. A network, storage,
 checksum, or signature failure can also be retried manually. Only duplicate
-concurrent work is collapsed to avoid starting the same task twice.
+concurrent work is collapsed to avoid starting the same task twice, and a
+single update version is notified only once to avoid repeated alerts.
 
 ## Signing and upgrade compatibility
 

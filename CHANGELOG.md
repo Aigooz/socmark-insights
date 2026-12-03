@@ -1,5 +1,20 @@
 # Changelog
 
+## 6.3.0 (251)
+
+- Added automatic foreground update checks on every home-screen resume.
+- Added a home update banner and an Android update notification for strictly
+  newer releases.
+- Added notification permission handling on Android 13 and later.
+- Added a persisted six-hour `JobScheduler` update check on Android 5.0 and
+  later.
+- Kept Android 15-20 startup safe by isolating the API 21 job implementation
+  behind a compatibility entry point.
+- De-duplicated repeated alerts for the same release without adding a failure
+  cooldown, retry cap, disabled flag, or download circuit breaker.
+- Retained unlimited in-task reconnect, validated Range continuation, and the
+  complete APK integrity and signing checks.
+
 ## 6.2.0 (250)
 
 - Removed the legacy application, launcher, more than forty old activities,

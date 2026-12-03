@@ -1,11 +1,11 @@
 {
   "packageName": "com.nasoft.socmark",
-  "versionCode": 250,
-  "versionName": "6.2.0",
+  "versionCode": 251,
+  "versionName": "6.3.0",
   "minSdk": 15,
-  "assetName": "socmark-6.2.0-insights-signed.apk",
-  "size": 9024345,
-  "sha256": "0dd837ef1ee5e0e2525b760ef100ba39f95cafb250763aa7be365cee7eaf4a13",
-  "releasedAt": "2026-12-03",
-  "notes": "彻底移除旧版遗留的 40 余个组件、第三方 SDK 入口、服务、包查询和全部原生库，运行时只保留简洁首页、数据洞察和应用内更新三个入口。随包 2026-11-29 已核验快照含 190 条记录（32 款手机、28 款移动 SoC、14 款桌面 CPU、19 款独立 GPU）及 14 张产品图，立即离线显示；成功核验的权威榜单仅作独立补充。更新继续支持无限重连和已验证断点续传，不设置下载熔断。"
+  "assetName": "socmark-6.3.0-insights-signed.apk",
+  "size": 9028441,
+  "sha256": "d03847b620cc5e60ab2220af544e244f16fcf0f66c34a6e8aa0a56a58e114bab",
+  "releasedAt": "2026-12-04",
+  "notes": "新增软件内更新推送：首页启动或回到前台自动检查，发现严格更高版本时显示更新横幅并发送系统通知；Android 13 及以上首次进入时请求通知权限，点击通知直达应用内更新页。Android 5.0 及以上每 6 小时执行持久化后台检查，Android 15-20 保持安全兼容。同一新版本只提醒一次，不设置失败冷却、禁用标记、重试上限或下载熔断；更新继续支持无限自动重连和已验证断点续传。"
 }
