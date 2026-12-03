@@ -8,7 +8,7 @@ fixed update feed used by the app.
 - Releases: <https://github.com/Aigooz/socmark-insights/releases/latest>
 - Update manifest:
   <https://github.com/Aigooz/socmark-insights/releases/latest/download/update.json>
-- Update page: in the app, open the side menu and choose **检查更新**
+- Update page: in the app, open **检查更新** on the simplified home screen.
 
 The app reads only this repository's fixed GitHub Releases endpoint. It verifies
 the release metadata, APK size, SHA-256, package name, version code, minimum
@@ -19,6 +19,17 @@ Downloads run inside the app with an HTTPS streaming client. Incomplete files
 are kept as `.part` files and resumed with a validated HTTP Range request.
 Progress, cancellation, and retry are handled directly instead of delegating to
 the device's system download service.
+
+## 6.1.0 data status
+
+The app remains offline-first. Its bundled snapshot is dated `2026-11-29` and
+contains 190 verified rows covering 32 phones, 28 mobile SoCs, 14 desktop CPUs,
+and 19 distinct desktop GPUs. Fourteen bundled product images are shown both
+on the home screen and in the insight view.
+
+The upstream real-time service was still returning an empty business payload
+when this release was built. Version 6.1.0 labels the data as an offline
+snapshot instead of presenting it as live data.
 
 ## Retry policy
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## 6.1.0 (242)
+
+- Replaced the legacy launcher with a concise local-first home screen.
+- Added direct phone imagery to the first screen and the insight view.
+- Bundled 190 verified rows dated 2026-11-29: 32 phones, 28 mobile SoCs,
+  14 desktop CPUs, and 19 distinct desktop GPUs.
+- Unified ranking, comparison, trend, composition, and source verification
+  behind one data-insight entry.
+- Kept the live service failure path explicit; empty upstream responses are not
+  presented as live data.
+
 ## 6.0.3 (235)
 
 - Replaced the system download service with an in-app HTTPS streaming
