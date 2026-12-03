@@ -1,5 +1,17 @@
 # Changelog
 
+## 6.1.1 (243)
+
+- Kept the concise offline-first home and data-insight flow introduced in
+  6.1.0.
+- Added automatic in-task reconnect for interrupted GitHub updates while
+  preserving validated HTTP Range continuation.
+- Retained unlimited retry with no persisted download circuit breaker.
+- Applied the same green visual system to the in-app updater.
+- Preserved the strict APK size, SHA-256, package, version, SDK, debug-flag,
+  and signing-certificate checks.
+- Added no claim that the empty upstream real-time service has recovered.
+
 ## 6.1.0 (242)
 
 - Replaced the legacy launcher with a concise local-first home screen.

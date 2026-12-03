@@ -1,11 +1,11 @@
 {
   "packageName": "com.nasoft.socmark",
-  "versionCode": 242,
-  "versionName": "6.1.0",
+  "versionCode": 243,
+  "versionName": "6.1.1",
   "minSdk": 15,
-  "assetName": "socmark-6.1.0-insights-signed.apk",
+  "assetName": "socmark-6.1.1-insights-signed.apk",
   "size": 14342037,
-  "sha256": "944a78941609996c0c3de71ea340fa483237b68e3a87d77c6a583a704f22ea7b",
+  "sha256": "bb2968b571f74290ea481ff396f5420ee521dc8577452b13ea3cc4b2813c100f",
   "releasedAt": "2026-12-03",
-  "notes": "重构为本地优先的简洁首页，直接展示 2026-11-29 已核验快照、四类实体统计和设备产品图；统一进入数据洞察页查看横向排名、纵向趋势、分数构成与权威来源。服务端实时接口当前仍返回空业务数据，本版明确显示离线状态并保留随包数据，不把离线内容伪装成实时数据。同步保留应用内 GitHub HTTPS 更新、不限次手动重试和完整 APK 校验。"
+  "notes": "保留离线优先简洁首页和 2026-11-29 已核验快照，补强应用内 GitHub 更新：单个下载任务断线后自动重连并从已验证断点续传，不设置下载熔断或重试上限；取消、HTTP 错误、长度不符、写盘失败和校验失败仍明确终止。安装前继续校验大小、SHA-256、包名、版本、SDK、调试标记和签名。实时接口仍为空业务数据，本版不宣称实时恢复。"
 }
