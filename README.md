@@ -3,6 +3,12 @@
 This repository publishes the rebuilt **手机性能排行** Android package and the
 fixed update feed used by the app.
 
+## Download
+
+Direct APK:
+
+<https://github.com/Aigooz/socmark-insights/releases/download/v6.1.2/socmark-6.1.2-insights-signed.apk>
+
 ## Latest release
 
 - Releases: <https://github.com/Aigooz/socmark-insights/releases/latest>
@@ -27,9 +33,11 @@ contains 190 verified rows covering 32 phones, 28 mobile SoCs, 14 desktop CPUs,
 and 19 distinct desktop GPUs. Fourteen bundled product images are shown both
 on the home screen and in the insight view.
 
-The upstream real-time service was still returning an empty business payload
-when this release was built. The app labels the data as an offline snapshot
-instead of presenting it as live data.
+Successful first-party and authoritative third-party page reads can add
+separately labeled rows to the visible dataset. The upstream real-time service
+was still returning an empty business payload when this release was built. The
+app labels the bundled snapshot as offline data instead of presenting it as
+the original live service.
 
 ## Retry policy
 

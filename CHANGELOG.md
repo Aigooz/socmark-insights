@@ -1,5 +1,20 @@
 # Changelog
 
+## 6.1.2 (244)
+
+- Removed the remaining legacy-style double navigation from the home and
+  data-insight screens.
+- Compressed filters, toolbar actions, charts, product cards, and panels so
+  the snapshot, four product images, ranking, and main data entry remain
+  visible sooner.
+- Added a compact section locator for ranking, full list, trend, composition,
+  distribution, and source verification.
+- Kept the bundled snapshot dated 2026-11-29 with 190 verified rows and
+  fourteen bundled product images.
+- Kept the empty upstream live-service boundary explicit; successful
+  authoritative page verification remains separately labeled and is not
+  represented as the original live API.
+
 ## 6.1.1 (243)
 
 - Kept the concise offline-first home and data-insight flow introduced in
