@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.0 (10000)
+
+- Reset the public version line to `1.0.0`; version code `10000` keeps updates
+  monotonic for devices already running the earlier test channel.
+- Added a permanent software-update card at the top of the home screen. It
+  shows the installed version and opens the in-app GitHub Releases updater.
+- Added coordinated light and dark themes across the home, product details,
+  ranking insights, update screen, and error feedback.
+- Added product dossiers with official imagery, key specifications, complete
+  verified fields, benchmark results, comparison, and source verification.
+- Added the official upcoming-product rail and the vivo S70 series
+  pre-announcement without presenting unverified specifications as facts.
+- Bundled 190 verified leaderboard rows, eight authoritative ranking entries,
+  and 15 official product images.
+- Kept GitHub-only HTTPS downloads with size, SHA-256, package, version,
+  minimum SDK, debug-flag, and signing-certificate verification.
+
 ## 6.3.0 (251)
 
 - Added automatic foreground update checks on every home-screen resume.

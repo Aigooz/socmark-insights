@@ -7,14 +7,15 @@ fixed update feed used by the app.
 
 Direct APK:
 
-<https://github.com/Aigooz/socmark-insights/releases/download/v6.3.0/socmark-6.3.0-insights-signed.apk>
+<https://github.com/Aigooz/socmark-insights/releases/download/v1.0.0/socmark-1.0.0-insights-signed.apk>
 
 ## Latest release
 
 - Releases: <https://github.com/Aigooz/socmark-insights/releases/latest>
 - Update manifest:
   <https://github.com/Aigooz/socmark-insights/releases/latest/download/update.json>
-- Update page: in the app, open **检查更新** on the simplified home screen.
+- Update page: in the app, tap the permanent **软件更新** card at the top of the
+  home screen or **检查更新** in the header.
 
 The app reads only this repository's fixed GitHub Releases endpoint. It verifies
 the release metadata, APK size, SHA-256, package name, version code, minimum
@@ -26,20 +27,20 @@ are kept as `.part` files and resumed with a validated HTTP Range request.
 Progress, cancellation, and retry are handled directly instead of delegating to
 the device's system download service.
 
-Starting with `6.3.0`, the app also checks for updates when the simplified home
-screen starts or returns to the foreground. A newer release produces both an
-in-app banner and a system notification. Android 5.0 and later schedules a
-persisted six-hour `JobScheduler` check subject to normal system background
-policy. Android 13 and later asks for notification permission. Tapping the
-notification opens the in-app updater.
+Starting with `1.0.0`, the home screen always shows the installed version and a
+visible software-update entry. The app also checks when the home screen starts
+or returns to the foreground. A newer release produces both an in-app banner
+and a system notification. Android 5.0 and later schedules a persisted six-hour
+`JobScheduler` check subject to normal system background policy. Android 13 and
+later asks for notification permission.
 
 ## Simplified runtime
 
-The `6.2.0` rebuild removes the legacy launcher, application subclass,
+The simplified rebuild removes the legacy launcher, application subclass,
 `FixService`, third-party commerce/advertising entry points, broad package
 queries, unused network/status-bar permissions, and all bundled native
-libraries. The manifest exposes only three activities: the simplified home,
-data insights, and the in-app updater.
+libraries. The manifest exposes only four activities: the simplified home,
+data insights, product details, and the in-app updater.
 
 The insight screen no longer waits on the old encrypted database. Its verified
 snapshot paints immediately, and successful authority checks can only add
@@ -50,7 +51,7 @@ upstream service while preserving the original data's source boundaries.
 
 The app remains offline-first. Its bundled snapshot is dated `2026-11-29` and
 contains 190 verified rows covering 32 phones, 28 mobile SoCs, 14 desktop CPUs,
-and 19 distinct desktop GPUs. Fourteen bundled product images are shown both
+and 19 distinct desktop GPUs. Fifteen bundled product images are shown both
 on the home screen and in the insight view.
 
 Successful first-party and authoritative third-party page reads can add

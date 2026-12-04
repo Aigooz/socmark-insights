@@ -1,11 +1,11 @@
 {
   "packageName": "com.nasoft.socmark",
-  "versionCode": 251,
-  "versionName": "6.3.0",
+  "versionCode": 10000,
+  "versionName": "1.0.0",
   "minSdk": 15,
-  "assetName": "socmark-6.3.0-insights-signed.apk",
-  "size": 9028441,
-  "sha256": "d03847b620cc5e60ab2220af544e244f16fcf0f66c34a6e8aa0a56a58e114bab",
+  "assetName": "socmark-1.0.0-insights-signed.apk",
+  "size": 9442323,
+  "sha256": "a4675d2a036c04f5fe0cf56d9516360ba5b14f03dd0e1efc2c5b7bccfd73db16",
   "releasedAt": "2026-12-04",
-  "notes": "新增软件内更新推送：首页启动或回到前台自动检查，发现严格更高版本时显示更新横幅并发送系统通知；Android 13 及以上首次进入时请求通知权限，点击通知直达应用内更新页。Android 5.0 及以上每 6 小时执行持久化后台检查，Android 15-20 保持安全兼容。同一新版本只提醒一次，不设置失败冷却、禁用标记、重试上限或下载熔断；更新继续支持无限自动重连和已验证断点续传。"
+  "notes": "从 1.0.0 起重置公开版本号，并新增首页常驻“软件更新”卡片，可直接查看当前版本并从 GitHub Releases 检查、下载和安装新版。本版同时包含深浅色统一界面、产品详情与完整参数、官方即将发布新品、190 条权威榜单数据和 15 款官方产品图。更新下载继续校验大小、SHA-256、包名、版本、最低 SDK、调试标记和签名。"
 }
