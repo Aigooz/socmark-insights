@@ -7,3 +7,4 @@ keystore.pass
 secret*
 token*
 *.apk
+!socmark-1.0.0-insights-signed.apk
