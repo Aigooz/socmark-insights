@@ -17,10 +17,14 @@ Direct APK:
 - Update page: in the app, tap the permanent **软件更新** card at the top of the
   home screen or **检查更新** in the header.
 
-The app reads only this repository's fixed GitHub Releases endpoint. It verifies
+The app reads only this repository's fixed GitHub distribution endpoints. It verifies
 the release metadata, APK size, SHA-256, package name, version code, minimum
 Android version, debug flag, and signing certificate before opening the system
 installer.
+
+Update checks and APK transfers use this repository's `main` branch through
+GitHub Raw first. If that endpoint is unavailable, the app automatically
+retries the matching GitHub Releases asset.
 
 Downloads run inside the app with an HTTPS streaming client. Incomplete files
 are kept as `.part` files and resumed with a validated HTTP Range request.
